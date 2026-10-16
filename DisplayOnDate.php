@@ -4,6 +4,7 @@ Plugin Name: Display On Date
 Description: Schedule content blocks to display during specified dates using shortcodes or PHP calls..
 Version: 1.2
 Author: risingisland
+Author URI: https://ko-fi.com/ericmontgomery
 */
 
 $DisplayOnDate = basename(__FILE__, ".php");
@@ -19,7 +20,7 @@ register_plugin(
 	i18n_r($DisplayOnDate.'/lang_Menu_Title'),
 	'1.2',
 	'risingisland',
-	'https://getsimple-ce.ovh/plugins/',
+	'https://getsimple-ce.ovh/ce-plugins/',
 	i18n_r($DisplayOnDate.'/lang_Description'),
 	'block',
 	'displayon_admin'
